@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Mesa Certa — Minha Coleção de Jogos",
+  "short_name": "Mesa Certa",
+  "lang": "pt-BR",
+  "start_url": "./?modo=mesa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b101a",
+  "theme_color": "#172536",
+  "description": "Escolha, organize e acompanhe partidas da sua coleção.",
+  "icons": [
+    {"src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

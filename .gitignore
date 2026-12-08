@@ -8,3 +8,10 @@ Mesa_Certa_Minhas_Avaliacoes*.json
 backups/
 Thumbs.db
 .DS_Store
+
+# Evidências e dados privados devem ficar fora do site
+auditoria/
+relatorios/
+capturas/
+*.zip
+backup-sintetico.json
