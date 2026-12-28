@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-27",
+  "versao": "2026-12-28",
   "origem": "Mesa Certa v4: catálogo editorial preexistente + 40 avaliações próprias (8 critérios) importadas em 06/11/2026. As notas são públicas no JSON; critérios de intensidade tratados como adequação por perfil.",
   "perfis": [
     {
@@ -115,7 +115,9 @@
           4,
           5
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/425428/survive-the-island"
+        "fonte": "https://boardgamegeek.com/boardgame/425428",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [],
@@ -144,7 +146,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/425428/survive-the-island",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 1
     },
     {
       "id": "magical-athlete-2025",
@@ -229,7 +232,9 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/454103/magical-athlete"
+        "fonte": "https://boardgamegeek.com/boardgame/454103",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [
@@ -277,7 +282,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/454103/magical-athlete",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 2
     },
     {
       "id": "tiranos-da-umbreterna-2021",
@@ -384,7 +390,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/336847/tyrants-of-the-underdark-board-game",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/336847",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 3
     },
     {
       "id": "small-world-of-warcraft",
@@ -499,7 +519,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/309630/small-world-of-warcraft",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/309630",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 4
     },
     {
       "id": "clank-catacumbas",
@@ -616,7 +651,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/365717/clank-catacombs",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/365717",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 5
     },
     {
       "id": "the-king-is-dead-segunda-edicao",
@@ -715,7 +764,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/319966/the-king-is-dead-second-edition",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/319966",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 6
     },
     {
       "id": "splendor-pokemon",
@@ -816,7 +879,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/406291",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/406291",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 7
     },
     {
       "id": "ethnos-second-edition",
@@ -922,7 +999,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/432527/ethnos-2nd-edition",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/432527",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 8
     },
     {
       "id": "toy-battle",
@@ -1023,7 +1116,19 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/434654/toy-battle",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/434654",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 9
     },
     {
       "id": "king-of-tokyo-monster-box",
@@ -1115,7 +1220,9 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/336755/king-tokyo-monster-box"
+        "fonte": "https://boardgamegeek.com/boardgame/336755",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [],
@@ -1145,7 +1252,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/336755/king-of-tokyo-monster-box",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 10
     },
     {
       "id": "claim-edicao-limitada",
@@ -1224,12 +1332,11 @@
           2
         ],
         "recomendadoCom": [
-          2,
-          3,
-          4
+          2
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/370325/claim-anniversary-edition",
-        "fonteEditora": "https://papergames.com.br/claim-edicao-limitada/"
+        "fonte": "https://boardgamegeek.com/boardgame/370325",
+        "consulta": "2026-12-28",
+        "escopo": "Claim Anniversary Edition"
       },
       "adquirido": true,
       "expansoes": [],
@@ -1262,7 +1369,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://papergames.com.br/claim-edicao-limitada/",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 11
     },
     {
       "id": "cyclades-legendary-edition",
@@ -1349,7 +1457,9 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/380619/cyclades-legendary-edition"
+        "fonte": "https://boardgamegeek.com/boardgame/380619",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [],
@@ -1380,7 +1490,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/380619/cyclades-legendary-edition",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 12
     },
     {
       "id": "fliptoons",
@@ -1495,7 +1606,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/449185/fliptoons",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/449185",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 13
     },
     {
       "id": "seas-of-strife",
@@ -1586,7 +1712,9 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/225482/seas-of-strife"
+        "fonte": "https://boardgamegeek.com/boardgame/225482",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [],
@@ -1611,7 +1739,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/225482/seas-of-strife",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 14
     },
     {
       "id": "clank-uma-aventura-de-construcao-de-baralho",
@@ -1728,7 +1857,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/201808/clank-a-deck-building-adventure",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/201808",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 15
     },
     {
       "id": "agent-avenue",
@@ -1834,7 +1977,20 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/422732/agent-avenue",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/422732",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 16
     },
     {
       "id": "tag-team",
@@ -1939,7 +2095,19 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/434906/tag-team",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/434906",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 17
     },
     {
       "id": "splendor-marvel",
@@ -2038,7 +2206,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/293296/splendor-marvel",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/293296",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 18
     },
     {
       "id": "o-senhor-dos-aneis-duelo-pela-terra-media",
@@ -2146,7 +2328,19 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/421006/the-lord-of-the-rings-duel-for-middle-earth",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/421006",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 19
     },
     {
       "id": "3-capitulos",
@@ -2243,7 +2437,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/423517/3-chapters",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/423517",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 20
     },
     {
       "id": "harmonies",
@@ -2361,7 +2571,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/414317/harmonies",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2,
+          3
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/414317",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 21
     },
     {
       "id": "spicy",
@@ -2467,7 +2693,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/299169/spicy",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/299169",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 22
     },
     {
       "id": "sea-salt-paper",
@@ -2564,7 +2806,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/367220/sea-salt-and-paper",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/367220",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 23
     },
     {
       "id": "piratas-3a-ed-pets",
@@ -2677,7 +2933,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://ludopedia.com.br/jogo/piratas-3-edicao",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 24
     },
     {
       "id": "fantasy-realms",
@@ -2776,7 +3033,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/223040/fantasy-realms",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2,
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/223040",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 25
     },
     {
       "id": "cascadia",
@@ -2875,7 +3148,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/295947/cascadia",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2,
+          3
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/295947",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 26
     },
     {
       "id": "captain-flip",
@@ -2972,7 +3261,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/393325/captain-flip",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/393325",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 27
     },
     {
       "id": "schotten-totten",
@@ -3071,7 +3375,19 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/372/schotten-totten",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/372",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 28
     },
     {
       "id": "ascension-edicao-10-anos",
@@ -3173,7 +3489,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/325810/ascension-fourth-edition",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/325810",
+        "consulta": "2026-12-28",
+        "escopo": "Ascension, 4ª edição de aniversário"
+      },
+      "ordemId": 29
     },
     {
       "id": "monopoly-pokemon-2025",
@@ -3278,7 +3609,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/439091/monopoly-pokemon-edition",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/439091",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 30
     },
     {
       "id": "munchkin",
@@ -3386,7 +3731,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/1927/munchkin",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/1927",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 31
     },
     {
       "id": "cockroach-poker-royal",
@@ -3492,102 +3852,155 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/129736/cockroach-poker-royal",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/129736",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 32
     },
     {
-      "id": "medievalia",
-      "nome": "Medievalia",
+      "id": "manopla-do-infinito-love-letter",
+      "nome": "Marvel • Manopla do Infinito: Um Jogo Love Letter",
       "jogadores": "2–6",
       "afinidade": {
-        "familia": "Menos indicado",
-        "casuais": "Situacional",
+        "familia": "Bom",
+        "churrasco": "Bom",
+        "casuais": "Muito forte",
         "estrategicos": "Situacional",
-        "casais": "Situacional",
-        "churrasco": "Menos indicado"
+        "casais": "Bom"
       },
       "classificacao": {
         "familia": {
-          "2": "POUCO INDICADO",
-          "3": "POUCO INDICADO",
-          "4": "POUCO INDICADO",
-          "5": "POUCO INDICADO",
-          "6": "POUCO INDICADO",
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "BOA",
+          "5": "PRIORIDADE",
+          "6": "BOA",
           "7": "—",
           "8": "—"
         },
         "casuais": {
-          "2": "SITUACIONAL",
-          "3": "SITUACIONAL",
-          "4": "SITUACIONAL",
-          "5": "SITUACIONAL",
-          "6": "SITUACIONAL",
+          "2": "BOA",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "BOA",
           "7": "—",
           "8": "—"
         },
         "estrategicos": {
           "2": "SITUACIONAL",
-          "3": "SITUACIONAL",
-          "4": "SITUACIONAL",
-          "5": "SITUACIONAL",
+          "3": "BOA",
+          "4": "BOA",
+          "5": "BOA",
           "6": "SITUACIONAL",
           "7": "—",
           "8": "—"
         },
         "casais": {
-          "2": "SITUACIONAL",
-          "3": "SITUACIONAL",
-          "4": "SITUACIONAL",
-          "5": "SITUACIONAL",
+          "2": "BOA",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "BOA",
           "6": "SITUACIONAL",
           "7": "—",
           "8": "—"
         },
         "churrasco": {
-          "2": "POUCO INDICADO",
-          "3": "POUCO INDICADO",
-          "4": "POUCO INDICADO",
-          "5": "POUCO INDICADO",
-          "6": "POUCO INDICADO",
+          "2": "SITUACIONAL",
+          "3": "SITUACIONAL",
+          "4": "PRIORIDADE",
+          "5": "BOA",
+          "6": "BOA",
           "7": "—",
           "8": "—"
         }
       },
-      "observacao": "Cartas e interação; menos evidências sobre grupo ideal.",
-      "fonte": "https://ludopedia.com.br/jogo/medievalia",
+      "observacao": "Dedução rápida com um contra todos. Em quatro ou cinco, Thanos enfrenta vários heróis, com vida compartilhada e informação limitada. Em dupla, o herói joga duas vezes seguidas.",
+      "fonte": "https://www.zmangames.com/game/infinity-gauntlet-a-love-letter-game/",
       "variante": null,
-      "ajustes": {},
-      "minhasNotas": {
-        "diversao": 2,
-        "facilidade": 2,
-        "estrategia": 1,
-        "interacao": 2,
-        "rejogabilidade": 1,
-        "empolgacao": 1,
-        "caos": 2,
-        "ritmo": 2
+      "ajustes": {
+        "2": "O herói faz dois turnos consecutivos após cada turno de Thanos. Usa uma só mão.",
+        "3": "Dois heróis dividem a trilha de vida.",
+        "4": "Thanos contra três heróis.",
+        "5": "Thanos contra quatro heróis.",
+        "6": "Cinco heróis. Mantenham as cartas abertas visíveis para todos."
       },
+      "minhasNotas": null,
       "adquirido": true,
       "expansoes": [],
-      "tags": [],
-      "guias": [],
-      "guiaPrincipal": null,
+      "tags": [
+        "confronto",
+        "assimetria"
+      ],
+      "editorialProvisorio": true,
+      "origemEditorial": "Estimativa por perfil, duração e interação até você ordenar esta mesa.",
+      "idioma": {
+        "edicao": "Galápagos, português",
+        "dependencia": "baixa",
+        "apoio": "Referências por jogador e guia rápido."
+      },
+      "guias": [
+        "manopla-do-infinito-guia-rapido-a4"
+      ],
+      "guiaPrincipal": "manopla-do-infinito-guia-rapido-a4",
       "auditoriaSolo": {
-        "estado": "Nenhuma modalidade solo documentada nas fontes consultadas",
+        "estado": "Não há modo solo oficial nesta edição.",
         "modalidades": [],
         "nota": null
       },
       "planejamento": {
-        "partidaMin": 30,
-        "partidaMax": 60,
-        "preparacao": 5,
-        "ensino": 10,
-        "complexidade": 3,
-        "estrategia": 3,
+        "partidaMin": 15,
+        "partidaMax": 15,
+        "preparacao": 2,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
         "caos": 3,
-        "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
-        "fonte": "https://ludopedia.com.br/jogo/medievalia",
-        "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+        "idioma": "Texto de efeito nas cartas. Na edição brasileira, em português.",
+        "natureza": "Duração da editora. Demais parâmetros são estimativas editoriais.",
+        "fonte": "https://www.zmangames.com/game/infinity-gauntlet-a-love-letter-game/"
+      },
+      "consultaRapida": {
+        "objetivo": "Um contra todos. Zere a vida do outro lado ou, como Thanos, reúna as seis Joias.",
+        "preparacao": "Heróis dividem a vida no topo e compram uma carta cada, de um monte de 16. Thanos começa com duas de 13 e vida conforme o total de jogadores.",
+        "turno": "Thanos começa. Compre uma, jogue uma e resolva. No combate, o menor valor perde uma vida, descarta e repõe. Se tiver poder, gaste uma ficha para somar 2. Empates não causam dano.",
+        "vitoria": "O lado sem vidas perde. No próprio turno, após resolver o efeito, Thanos também pode vencer mostrando as seis Joias entre a mão e as cartas abertas.",
+        "atencao": "Em dois, o herói joga dois turnos seguidos com uma única mão. A carta 2 permite olhar pessoalmente e a Joia do Espaço permite dois combates contra o mesmo herói.",
+        "guia": "manopla-do-infinito-guia-rapido-a4",
+        "paginas": [
+          1
+        ],
+        "natureza": "Consulta independente. Em caso de dúvida, consulte o manual da sua edição."
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/304285",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 51
     },
     {
       "id": "dungeons-drinks",
@@ -3682,7 +4095,20 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/313454/dungeons-and-drinks",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/313454",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 34
     },
     {
       "id": "that-s-not-a-hat",
@@ -3786,7 +4212,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/375651/thats-not-a-hat",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          5
+        ],
+        "recomendadoCom": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/375651",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 35
     },
     {
       "id": "war-game-of-thrones",
@@ -3887,7 +4329,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://ludopedia.com.br/jogo/war-game-of-thrones",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 36
     },
     {
       "id": "o-senhor-dos-aneis-o-confronto",
@@ -3988,7 +4431,19 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/18833/the-lord-of-the-rings-the-confrontation",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/18833",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 37
     },
     {
       "id": "geeks-vs-trolls-caos-em-8",
@@ -4112,7 +4567,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://ludopedia.com.br/jogo/geeks-vs-trolls",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 38
     },
     {
       "id": "codenames-imagens",
@@ -4219,7 +4675,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/198773/codenames-pictures",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          6
+        ],
+        "recomendadoCom": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/198773",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 39
     },
     {
       "id": "skull-king",
@@ -4315,7 +4787,9 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/150145/skull-king"
+        "fonte": "https://boardgamegeek.com/boardgame/150145",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
       },
       "adquirido": true,
       "expansoes": [],
@@ -4361,7 +4835,8 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://boardgamegeek.com/boardgame/150145/skull-king",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "ordemId": 40
     },
     {
       "id": "bang-dice-explosion",
@@ -4490,7 +4965,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://bang.dvgames.com/prod.php?id=24",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          6,
+          7
+        ],
+        "recomendadoCom": [
+          6,
+          7
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/422159",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 41
     },
     {
       "id": "marvel-united",
@@ -4664,7 +5153,22 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://www.cmon.com/wp-content/uploads/2023/06/MUN016_Multiverse_Rulebook_web.pdf",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/298047",
+        "consulta": "2026-12-28",
+        "escopo": "Marvel United, jogo-base"
+      },
+      "ordemId": 42
     },
     {
       "id": "ace-of-spades",
@@ -4772,7 +5276,20 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://devir.com.br/ace-of-spades-preview/",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          1
+        ],
+        "recomendadoCom": [
+          1,
+          2
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/429861",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 43
     },
     {
       "id": "rumble-nation",
@@ -4878,7 +5395,21 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://www.asmodee.co.uk/products/asmhbjrbn0101-rumble-nation",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/266722",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 44
     },
     {
       "id": "warzoo-dicefare",
@@ -4991,7 +5522,25 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3,
+          4,
+          5
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/453212",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 45
     },
     {
       "id": "dungeon-mayhem",
@@ -5117,7 +5666,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://wpn.wizards.com/en/products/dungeon-mayhem-monster-madness",
         "idioma": "Consultar a edição e o guia; dependência não aferida individualmente."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/295577",
+        "consulta": "2026-12-28",
+        "escopo": "Dungeon Mayhem com Monster Madness"
+      },
+      "ordemId": 46
     },
     {
       "id": "here-to-slay",
@@ -5248,7 +5813,23 @@
         "natureza": "Estimativa editorial R04 para organização; sem cronometragem",
         "fonte": "https://unstablegameswiki.com/index.php?title=Here_To_Slay",
         "idioma": "Inglês; cartas com texto. Materiais traduzidos disponíveis."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3,
+          4
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/299252",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 47
     },
     {
       "id": "medievallons",
@@ -5372,9 +5953,11 @@
           4,
           5
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/439805/medievallons",
-        "consulta": "2026-12-27"
-      }
+        "fonte": "https://boardgamegeek.com/boardgame/439805",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 48
     },
     {
       "id": "dino-racer",
@@ -5499,9 +6082,11 @@
           5,
           6
         ],
-        "fonte": "https://boardgamegeek.com/boardgame/462945/dino-racer",
-        "consulta": "2026-12-27"
-      }
+        "fonte": "https://boardgamegeek.com/boardgame/462945",
+        "consulta": "2026-12-28",
+        "escopo": "Jogo de referência no BGG"
+      },
+      "ordemId": 49
     },
     {
       "id": "caveiras-de-sedlec",
@@ -5680,7 +6265,21 @@
           2
         ],
         "natureza": "Guia rápido do Mesa Certa, baseado no manual da edição indicada."
-      }
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          2
+        ],
+        "recomendadoCom": [
+          1,
+          2,
+          3
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/303553",
+        "consulta": "2026-12-28",
+        "escopo": "Skulls of Sedlec, jogo-base até 3"
+      },
+      "ordemId": 50
     }
   ],
   "escolhasRapidas": {
@@ -5978,12 +6577,30 @@
       "Claim 2",
       "Flip 7",
       "Rebel Princess",
-      "Trio"
+      "Trio",
+      "Medievalia"
     ],
     "observacao": "Claim: Edição Limitada permanece; suas duas entradas duplicadas foram retiradas.",
     "avaliacoesIncorporadasEm": "2026-11-06",
     "versaoModeloRecomendacao": "v4.0",
-    "notaAvaliacao": "40 jogos com 8 notas próprias; não foram inferidos perfis nem quantidades diretamente da planilha."
+    "notaAvaliacao": "40 jogos com 8 notas próprias; não foram inferidos perfis nem quantidades diretamente da planilha.",
+    "arquivoR06": [
+      {
+        "id": "medievalia",
+        "nome": "Medievalia",
+        "notasHistoricas": {
+          "diversao": 2,
+          "facilidade": 2,
+          "estrategia": 1,
+          "interacao": 2,
+          "rejogabilidade": 1,
+          "empolgacao": 1,
+          "caos": 2,
+          "ritmo": 2
+        },
+        "retiradoEm": "2026-12-28"
+      }
+    ]
   },
   "modeloNotas": {
     "versao": "v4.0",
@@ -6073,7 +6690,7 @@
     "regraCautela": "Quantidades incompatíveis nunca se tornam válidas por boas notas; adaptação experimental continua opcional e identificada. BGG melhor/recomendado influencia moderadamente a posição quando disponível."
   },
   "schema": 5,
-  "edicao": "Mesa Certa V5 · R05",
+  "edicao": "Mesa Certa V5 · R06",
   "origemV5": {
     "base": "cbe1e94f1765dacae929aad64d49164c5b0365d8",
     "notasHistoricas": 320,
@@ -10038,6 +10655,54 @@
       "data": "2026-12-27",
       "paginas": 2,
       "sha256": "625b7adc55ff0055eb7b5af026c216df5c441c8f9ee3a6d65e1bfb30967e028c"
+    },
+    {
+      "id": "manopla-do-infinito-guia-rapido-a4",
+      "jogos": [
+        "manopla-do-infinito-love-letter"
+      ],
+      "titulo": "Manopla do Infinito • Um Jogo Love Letter · Guia rápido A4",
+      "arquivo": "Manopla_do_Infinito_Love_Letter_Guia_Rapido_A4.pdf",
+      "url": "guias/Manopla_do_Infinito_Love_Letter_Guia_Rapido_A4.pdf",
+      "permissao": "Resumo original do Mesa Certa feito para a coleção.",
+      "natureza": "Consulta independente. Em caso de dúvida, consulte o manual da sua edição.",
+      "tipo": "consulta-rapida",
+      "secoes": [
+        {
+          "titulo": "01   PREPARAÇÃO",
+          "pagina": 1,
+          "texto": "Escolham Thanos e distribuam as referências. Embaralhem os dois baralhos separadamente e deixem as fichas de poder ao alcance de todos.\nHeróis • Cada herói compra 1 das 16 cartas do seu baralho comum. A equipe começa com a vida no topo da trilha dos heróis.\nThanos • Compre 2 das suas 13 cartas. Marque a vida no espaço do total de participantes, contando também Thanos."
+        },
+        {
+          "titulo": "02   TURNO",
+          "pagina": 1,
+          "texto": "Thanos começa. Sigam em sentido horário. Compre 1 do seu baralho, baixe 1 carta aberta à sua frente e aplique o texto. Thanos conserva 2 na mão e cada herói, 1.\nMantenham visíveis as cartas jogadas. Podem comentar o que está à vista, sem revelar cartas vistas em segredo ou dirigir a jogada de outra pessoa."
+        },
+        {
+          "titulo": "03   VITÓRIA",
+          "pagina": 1,
+          "texto": "Vida • Se uma equipe chegar a zero, a outra vence imediatamente.\nEstalo • No próprio turno, Thanos pode mostrar as 6 Joias somando a mão e as cartas abertas à sua frente. Termine o efeito em curso antes de conferir as Joias.\nExemplo • Com 4 Joias abertas e 2 na mão, Thanos pode estalar os dedos no seu turno sem precisar baixar as últimas duas."
+        },
+        {
+          "titulo": "04   COMBATE",
+          "pagina": 1,
+          "texto": "Compare em segredo os valores das cartas que sobraram na mão. O herói usa sua única carta. Se Thanos iniciou, ele escolhe uma das suas. Se o herói iniciou, sorteia uma da mão de Thanos.\nPoder • Quem tiver fichas deve gastar exatamente 1 por combate para somar 2 ao valor da carta. Devolva a ficha ao estoque.\nO menor perde. O vencedor mantém a carta. Em empate, ambos mantêm as suas e ninguém perde vida."
+        },
+        {
+          "titulo": "05   CARTA DERROTADA E REPOSIÇÃO",
+          "pagina": 1,
+          "texto": "Por combate ou efeito, a equipe perde 1 vida. Descarte a carta aberta e compre outra. Se ela mandar reembaralhar, compre antes de devolvê-la ao baralho. Ninguém é eliminado.\nQuando o baralho dos heróis acabar, reembaralhe as cartas abertas dos heróis. Se Thanos precisar comprar sem cartas, pule a compra e siga com uma a menos."
+        },
+        {
+          "titulo": "06   EM DOIS JOGADORES",
+          "pagina": 1,
+          "texto": "Após cada turno de Thanos, o herói faz 2 turnos completos seguidos, mantendo uma única mão. Ao jogar um 2, ele próprio olha a carta aleatória de Thanos.\nA Joia do Espaço permite lutar duas vezes contra o mesmo herói. Termine o primeiro combate e reponha a carta derrotada antes do segundo."
+        }
+      ],
+      "fonte": "https://images.zmangames.com/filer_public/89/0d/890dab41-1bd3-473a-9cbe-02052c70572c/mz01en_rulebook_web.pdf",
+      "data": "2026-12-28",
+      "paginas": 1,
+      "sha256": "45fa954face3dc9f509641e53493868e631a362327159cc6e601321223533d19"
     }
   ],
   "pendencias": [
@@ -10068,11 +10733,6 @@
       "arquivo": "Cyclades_Legendary_Ofertas_em_Disputa_A4.pdf",
       "jogoId": "cyclades-legendary-edition",
       "motivo": "Não encontrado no ZIP nem na busca nominal em Downloads. Metadados cadastrados; sem link fictício."
-    },
-    {
-      "jogoId": "medievalia",
-      "arquivo": null,
-      "motivo": "Guia rápido não fornecido. A ficha conserva o catálogo existente; não foram inventadas regras."
     },
     {
       "jogoId": "dungeons-drinks",
@@ -11447,42 +12107,6 @@
       "complexidade": "Estimativa editorial: média",
       "duracao": null,
       "resumoContextual": "Variante de mesa. Manter regras de passar cartas para além do limite."
-    },
-    {
-      "id": "medievalia-base",
-      "jogoId": "medievalia",
-      "nome": "Partida individual",
-      "versao": "1",
-      "origem": "oficial",
-      "maturidade": "regras-documentadas",
-      "tipos": [
-        "individual"
-      ],
-      "tags": [],
-      "configuracoes": [
-        {
-          "pessoas": 2
-        },
-        {
-          "pessoas": 3
-        },
-        {
-          "pessoas": 4
-        },
-        {
-          "pessoas": 5
-        },
-        {
-          "pessoas": 6
-        }
-      ],
-      "requer": [],
-      "app": false,
-      "guias": [],
-      "compatibilidade": "Aplicar as regras e componentes da edição indicada.",
-      "complexidade": "Conforme regras da edição",
-      "duracao": null,
-      "resumoContextual": "Cartas e interação; menos evidências sobre grupo ideal."
     },
     {
       "id": "dungeons-drinks-base",
@@ -15812,6 +16436,103 @@
         "chefoes": 0
       },
       "justificativaSolo": "Quebra-cabeça de pontuação com duas estruturas e metas variáveis. Sem oponente, campanha, confronto ou chefão. Valores editoriais iniciais."
+    },
+    {
+      "id": "manopla-do-infinito-love-letter-duelo",
+      "jogoId": "manopla-do-infinito-love-letter",
+      "nome": "Thanos contra um herói",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual",
+        "um-contra-todos"
+      ],
+      "tags": [
+        "confronto",
+        "assimetria"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "manopla-do-infinito-guia-rapido-a4"
+      ],
+      "compatibilidade": "Em dois, o herói joga dois turnos seguidos com uma única mão. A carta 2 permite olhar pessoalmente e a Joia do Espaço permite dois combates contra o mesmo herói.",
+      "complexidade": "Leve",
+      "duracao": "15 min",
+      "planejamento": {
+        "partidaMin": 15,
+        "partidaMax": 15,
+        "preparacao": 2,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 3,
+        "idioma": "Texto de efeito nas cartas. Na edição brasileira, em português.",
+        "natureza": "Duração da editora. Demais parâmetros são estimativas editoriais.",
+        "fonte": "manopla-do-infinito-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Intercale o turno de Thanos com dois turnos do herói. Acompanhe as Joias abertas e guarde cartas fortes para o combate."
+    },
+    {
+      "id": "manopla-do-infinito-love-letter-grupo",
+      "jogoId": "manopla-do-infinito-love-letter",
+      "nome": "Thanos contra os heróis",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "um-contra-todos",
+        "equipes"
+      ],
+      "tags": [
+        "confronto",
+        "assimetria"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 3
+        },
+        {
+          "pessoas": 4
+        },
+        {
+          "pessoas": 5
+        },
+        {
+          "pessoas": 6
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "manopla-do-infinito-guia-rapido-a4"
+      ],
+      "compatibilidade": "Heróis usam mãos separadas e não podem revelar o que viram em segredo.",
+      "complexidade": "Leve",
+      "duracao": "15 min",
+      "planejamento": {
+        "partidaMin": 15,
+        "partidaMax": 15,
+        "preparacao": 2,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 3,
+        "idioma": "Texto de efeito nas cartas. Na edição brasileira, em português.",
+        "natureza": "Duração da editora. Demais parâmetros são estimativas editoriais.",
+        "fonte": "manopla-do-infinito-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Uma pessoa tenta reunir as seis Joias. As outras dividem a vida e tentam derrotar Thanos antes do estalo."
     }
   ],
   "recursos": [
@@ -16713,7 +17434,7 @@
       "homologado": "Homologado pelo usuário"
     }
   },
-  "revisao": "R05",
+  "revisao": "R06",
   "skullKingR04": {
     "edicao": "Devir — confirmada pelo proprietário",
     "fonte": "Manual Devir em português publicado pela Grandpa Beck’s Games, copyright 2024",
@@ -18876,5 +19597,11 @@
     ],
     "criterio": "Perfis e escala histórica R04.1. As três fichas usam adequação editorial até que haja avaliações pessoais. As duas modalidades solo de Sedlec têm pesos próprios do ranking solo.",
     "guias": "Resumos originais do Mesa Certa em português. As regras oficiais prevalecem."
+  },
+  "origemR06": {
+    "anterior": "R05",
+    "adicionado": "manopla-do-infinito-love-letter",
+    "removido": "medievalia",
+    "metodo": "Ordem por mesa, ajuste de quantidade e frequência de encontros. Escolhas do quadro salvas separadamente do catálogo."
   }
 }
