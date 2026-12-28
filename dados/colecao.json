@@ -1,5 +1,5 @@
 {
-  "versao": "2026-12-08",
+  "versao": "2026-12-27",
   "origem": "Mesa Certa v4: catálogo editorial preexistente + 40 avaliações próprias (8 critérios) importadas em 06/11/2026. As notas são públicas no JSON; critérios de intensidade tratados como adequação por perfil.",
   "perfis": [
     {
@@ -5249,6 +5249,438 @@
         "fonte": "https://unstablegameswiki.com/index.php?title=Here_To_Slay",
         "idioma": "Inglês; cartas com texto. Materiais traduzidos disponíveis."
       }
+    },
+    {
+      "id": "medievallons",
+      "nome": "Medievallons",
+      "jogadores": "2–5",
+      "afinidade": {
+        "familia": "Situacional",
+        "casuais": "Muito forte",
+        "estrategicos": "Situacional",
+        "casais": "Bom",
+        "churrasco": "Muito forte"
+      },
+      "classificacao": {
+        "familia": {
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "BOA",
+          "5": "SITUACIONAL",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "casuais": {
+          "2": "SITUACIONAL",
+          "3": "PRIORIDADE",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "estrategicos": {
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "BOA",
+          "5": "SITUACIONAL",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "casais": {
+          "2": "BOA",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "BOA",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "churrasco": {
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        }
+      },
+      "observacao": "As guildas em português favorecem mesas casuais de 3–5. Quem abre a segunda costuma virar alvo. Em dupla, a disputa é uma série curta.",
+      "fonte": "https://www.conclaveweb.com.br/produto/medievallons-309",
+      "variante": null,
+      "ajustes": {
+        "2": "Quebra-Ciclo no amarelo. Jogue até duas vitórias em no máximo três partidas."
+      },
+      "minhasNotas": null,
+      "adquirido": true,
+      "tags": [
+        "confronto",
+        "sabotagem",
+        "combos"
+      ],
+      "expansoes": [],
+      "editorialProvisorio": true,
+      "origemEditorial": "Classificação editorial por perfil e tamanho de mesa a partir das regras, duração e interação. Sem avaliação pessoal.",
+      "idioma": {
+        "edicao": "Português • Conclave, 13 poderes de leitura curta.",
+        "dependencia": "baixa",
+        "apoio": "Guia rápido do Mesa Certa em português."
+      },
+      "guias": [
+        "medievallons-guia-rapido-a4"
+      ],
+      "guiaPrincipal": "medievallons-guia-rapido-a4",
+      "auditoriaSolo": {
+        "estado": "Nenhuma modalidade solo documentada nas fontes consultadas",
+        "modalidades": [],
+        "nota": null
+      },
+      "planejamento": {
+        "partidaMin": 30,
+        "partidaMax": 40,
+        "preparacao": 2,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Português • Conclave, 13 poderes de leitura curta.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "https://www.conclaveweb.com.br/produto/medievallons-309"
+      },
+      "consultaRapida": {
+        "objetivo": "Baixe sua terceira guilda antes que desmontem as anteriores.",
+        "preparacao": "Dê 6 cartas a cada um e vire uma no descarte. Quebra-Ciclo no fundo, vermelho em grupo e amarelo em dupla.",
+        "turno": "Use uma carta, abra uma guilda com 3 ou mais iguais, ative uma sua ou estenda-a. Resolva o efeito e compre 1.",
+        "vitoria": "A terceira guilda vence na hora. Esgotado o monte no amarelo, compare guildas e membros, depois cartas na mão. Persistindo, vitória compartilhada.",
+        "atencao": "Abaixo de 3 membros, a guilda se desfaz e as duas cartas voltam à mão. Em dupla, vença duas partidas em até três.",
+        "guia": "medievallons-guia-rapido-a4",
+        "paginas": [
+          1
+        ],
+        "natureza": "Guia rápido do Mesa Certa, baseado no manual da edição indicada."
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          3,
+          4
+        ],
+        "recomendadoCom": [
+          3,
+          4,
+          5
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/439805/medievallons",
+        "consulta": "2026-12-27"
+      }
+    },
+    {
+      "id": "dino-racer",
+      "nome": "Dino Racer",
+      "jogadores": "2–6",
+      "afinidade": {
+        "familia": "Muito forte",
+        "casuais": "Muito forte",
+        "estrategicos": "Situacional",
+        "casais": "Muito forte",
+        "churrasco": "Muito forte"
+      },
+      "classificacao": {
+        "familia": {
+          "2": "BOA",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "PRIORIDADE",
+          "7": "—",
+          "8": "—"
+        },
+        "casuais": {
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "PRIORIDADE",
+          "7": "—",
+          "8": "—"
+        },
+        "estrategicos": {
+          "2": "BOA",
+          "3": "SITUACIONAL",
+          "4": "SITUACIONAL",
+          "5": "SITUACIONAL",
+          "6": "SITUACIONAL",
+          "7": "—",
+          "8": "—"
+        },
+        "casais": {
+          "2": "BOA",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "BOA",
+          "7": "—",
+          "8": "—"
+        },
+        "churrasco": {
+          "2": "SITUACIONAL",
+          "3": "BOA",
+          "4": "PRIORIDADE",
+          "5": "PRIORIDADE",
+          "6": "PRIORIDADE",
+          "7": "—",
+          "8": "—"
+        }
+      },
+      "observacao": "Corrida de torcida e apostas por cartas. Em 4–6 o grupo disputa o pódio com poucas regras e bastante imprevisibilidade. Em 2–3 vale experimentar a escolha dupla.",
+      "fonte": "https://www.underdoggames.com/pages/dr-how-to-play",
+      "variante": null,
+      "ajustes": {
+        "2": "Na opção de duas escolhas, abra 5 cartas.",
+        "3": "Na opção de duas escolhas, abra 7 cartas.",
+        "6": "Abra 7 cartas e guarde 1 por pessoa. O dino da sobra avança mais uma casa."
+      },
+      "minhasNotas": null,
+      "adquirido": true,
+      "tags": [],
+      "expansoes": [],
+      "editorialProvisorio": true,
+      "origemEditorial": "Classificação editorial por perfil e tamanho de mesa a partir das regras, duração e interação. Sem avaliação pessoal.",
+      "idioma": {
+        "edicao": "Guia em português com os nomes dos efeitos do manual da Underdog Games.",
+        "dependencia": "baixa",
+        "apoio": "Guia rápido do Mesa Certa em português."
+      },
+      "guias": [
+        "dino-racer-guia-rapido-a4"
+      ],
+      "guiaPrincipal": "dino-racer-guia-rapido-a4",
+      "auditoriaSolo": {
+        "estado": "Nenhuma modalidade solo documentada nas fontes consultadas",
+        "modalidades": [],
+        "nota": null
+      },
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 3,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Guia em português com os nomes dos efeitos do manual da Underdog Games.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "https://www.underdoggames.com/pages/dr-how-to-play"
+      },
+      "consultaRapida": {
+        "objetivo": "Some mais pontos com as cartas dos três dinos que chegam na frente em cada prova.",
+        "preparacao": "Alinhe T-Rex, Raptor, Steggy, Tri-Top e Bronto de cima para baixo. Use 7, 8 e 9 checkpoints em sequência. Race End fica sob o monte.",
+        "turno": "O narrador abre uma carta a mais que o total de pessoas, movendo os dinos a cada revelação. A partir dele, peguem uma cada. A sobra move mais 1.",
+        "vitoria": "A bandeira encerra a prova imediatamente. Pontue o pódio. Após três provas ou Race End, some os pontos e desfaça empates pela melhor prova.",
+        "atencao": "Vire o checkpoint assim que todos o alcançarem ou passarem. A raia superior vence o empate de pista. Sem escolha de cartas, o narrador não troca.",
+        "guia": "dino-racer-guia-rapido-a4",
+        "paginas": [
+          1
+        ],
+        "natureza": "Guia rápido do Mesa Certa, baseado no manual da edição indicada."
+      },
+      "preferenciaComunidade": {
+        "melhorCom": [
+          4,
+          5,
+          6
+        ],
+        "recomendadoCom": [
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "fonte": "https://boardgamegeek.com/boardgame/462945/dino-racer",
+        "consulta": "2026-12-27"
+      }
+    },
+    {
+      "id": "caveiras-de-sedlec",
+      "nome": "Caveiras de Sedlec",
+      "jogadores": "1–4",
+      "afinidade": {
+        "familia": "Bom",
+        "casuais": "Bom",
+        "estrategicos": "Muito forte",
+        "casais": "Muito forte",
+        "churrasco": "Situacional"
+      },
+      "classificacao": {
+        "familia": {
+          "2": "BOA",
+          "3": "BOA",
+          "4": "SITUACIONAL",
+          "5": "—",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "casuais": {
+          "2": "BOA",
+          "3": "BOA",
+          "4": "SITUACIONAL",
+          "5": "—",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "estrategicos": {
+          "2": "PRIORIDADE",
+          "3": "PRIORIDADE",
+          "4": "BOA",
+          "5": "—",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "casais": {
+          "2": "PRIORIDADE",
+          "3": "PRIORIDADE",
+          "4": "BOA",
+          "5": "—",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        },
+        "churrasco": {
+          "2": "SITUACIONAL",
+          "3": "SITUACIONAL",
+          "4": "SITUACIONAL",
+          "5": "—",
+          "6": "—",
+          "7": "—",
+          "8": "—"
+        }
+      },
+      "observacao": "Quebra-cabeça espacial curto. A edição brasileira inclui a base, oito módulos de caveiras e dois de escultura solo. A interação vem da disputa pelas cartas abertas.",
+      "fonte": "https://boardgamegeek.com/boardgame/422012/caveiras-de-sedlec",
+      "variante": null,
+      "ajustes": {
+        "1": "Sem mão. Complete uma escultura e um ossuário de 9 cartas cada.",
+        "2": "Monte três fileiras de 4, 3 e 2 cartas.",
+        "3": "Monte três fileiras de 3, 2 e 1 carta.",
+        "4": "Inclua pelo menos 6 cartas extras de caveiras. A configuração sugerida usa Carrascos."
+      },
+      "minhasNotas": null,
+      "adquirido": true,
+      "tags": [
+        "combos"
+      ],
+      "expansoes": [
+        {
+          "id": "sedlec-carrascos",
+          "nome": "Carrascos",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-guardas",
+          "nome": "Guardas do Castelo",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-poetas",
+          "nome": "Poetas",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-seguidores",
+          "nome": "Seguidores",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-mercadores",
+          "nome": "Mercadores",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-bobos",
+          "nome": "Bobos da Corte",
+          "adquirido": true,
+          "cartas": 1
+        },
+        {
+          "id": "sedlec-campeoes",
+          "nome": "Campeões",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-grandes-campeoes",
+          "nome": "Grandes Campeões",
+          "adquirido": true,
+          "cartas": 1
+        },
+        {
+          "id": "sedlec-ostensorio",
+          "nome": "Ostensório",
+          "adquirido": true,
+          "cartas": 6
+        },
+        {
+          "id": "sedlec-coroa",
+          "nome": "Coroa de Ossos",
+          "adquirido": true,
+          "cartas": 6
+        }
+      ],
+      "editorialProvisorio": true,
+      "origemEditorial": "Classificação editorial por perfil e tamanho de mesa a partir das regras, duração e interação. Sem avaliação pessoal.",
+      "idioma": {
+        "edicao": "Português • Across the Board, edição com dez miniexpansões.",
+        "dependencia": "baixa",
+        "apoio": "Guia rápido do Mesa Certa em português."
+      },
+      "guias": [
+        "caveiras-de-sedlec-guia-rapido-a4"
+      ],
+      "guiaPrincipal": "caveiras-de-sedlec-guia-rapido-a4",
+      "auditoriaSolo": {
+        "estado": "Modalidades documentadas",
+        "modalidades": [
+          "caveiras-de-sedlec-ostensorio",
+          "caveiras-de-sedlec-coroa"
+        ],
+        "nota": null
+      },
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 2,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 4,
+        "caos": 1,
+        "idioma": "Português • Across the Board, edição com dez miniexpansões.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "https://boardgamegeek.com/boardgame/422012/caveiras-de-sedlec"
+      },
+      "consultaRapida": {
+        "objetivo": "Monte um ossuário e pontue pela posição de cada caveira.",
+        "preparacao": "Em 2–3, use 6 pilhas de 3 e abra um topo. Em 4, acrescente 6 cartas de caveiras. No solo, use quatro pilhas e duas cartas de Escultura.",
+        "turno": "Cave e pegue uma das recém-reveladas, colete uma já aberta ou empilhe. Começou com duas na mão? Empilhe. No solo, coloque direto.",
+        "vitoria": "Complete 4 + 3 + 2 em dupla ou 3 + 2 + 1 em 3–4. Compare totais e depois os maiores subtotais. Solo com duas estruturas de 9 cartas.",
+        "atencao": "Uma fileira de cartas equivale a dois níveis de caveiras. Quinas não contam como adjacência. O verso cobre os módulos e o solo.",
+        "guia": "caveiras-de-sedlec-guia-rapido-a4",
+        "paginas": [
+          1,
+          2
+        ],
+        "natureza": "Guia rápido do Mesa Certa, baseado no manual da edição indicada."
+      }
     }
   ],
   "escolhasRapidas": {
@@ -5641,7 +6073,7 @@
     "regraCautela": "Quantidades incompatíveis nunca se tornam válidas por boas notas; adaptação experimental continua opcional e identificada. BGG melhor/recomendado influencia moderadamente a posição quando disponível."
   },
   "schema": 5,
-  "edicao": "Mesa Certa V5 · R04.1",
+  "edicao": "Mesa Certa V5 · R05",
   "origemV5": {
     "base": "cbe1e94f1765dacae929aad64d49164c5b0365d8",
     "notasHistoricas": 320,
@@ -9442,16 +9874,180 @@
         }
       ],
       "tipo": "consulta-rapida"
+    },
+    {
+      "id": "medievallons-guia-rapido-a4",
+      "jogos": [
+        "medievallons"
+      ],
+      "titulo": "Medievallons · Guia rápido A4",
+      "arquivo": "Medievallons_Guia_Rapido_A4.pdf",
+      "url": "guias/Medievallons_Guia_Rapido_A4.pdf",
+      "permissao": "Resumo original do Mesa Certa para a atualização autorizada pelo proprietário.",
+      "natureza": "Guia de consulta independente. Em caso de dúvida, prevalece o manual da edição.",
+      "tipo": "consulta-rapida",
+      "secoes": [
+        {
+          "titulo": "01   PREPARAÇÃO",
+          "pagina": 1,
+          "texto": "Embaralhe as 104 cartas de guilda. Ponha a carta Quebra-Ciclo sob o monte, com o vermelho para cima. Em duelo, comece no amarelo.\nDê 6 cartas fechadas a cada pessoa. Abra a próxima no descarte e sorteie quem começa. Joguem em sentido horário. A mão não tem limite."
+        },
+        {
+          "titulo": "02   TURNO  /  FAÇA UMA AÇÃO E COMPRE 1 CARTA",
+          "pagina": 1,
+          "texto": "Usar carta   Resolva o poder de uma carta da mão e só depois descarte essa carta.\nFundar   Baixe pelo menos 3 iguais e use o poder. Vale repetir um tipo de guilda já presente.\nAtivar   Use o poder de uma guilda sua de um turno anterior. Você não gasta carta da mão.\nEstender   Anexe uma ou mais cartas compatíveis a uma guilda sua e resolva o poder dela.\n   Se uma guilda ficar com 2 cartas, devolva as duas à mão do dono. Uma quarta carta protege a guilda de uma perda."
+        },
+        {
+          "titulo": "03   VITÓRIA E FIM DO BARALHO",
+          "pagina": 1,
+          "texto": "A terceira guilda encerra a partida imediatamente. Se o vermelho aparecer antes, vire para amarelo. Mantenha o topo do descarte e reembaralhe o restante sobre o marcador.\nQuando aparecer o amarelo, pare. Vence quem tiver mais guildas e membros em jogo. Em empate, vence a maior mão. Persistindo, dividam a vitória.\n   Duelo • O primeiro esgotamento já encerra a partida. Quem vencer duas partidas em até três leva a disputa."
+        },
+        {
+          "titulo": "04   OS 13 PODERES",
+          "pagina": 1,
+          "texto": "Artesão   Recupere a carta visível do descarte.\nAssassino   Descarte um membro de qualquer guilda da mesa.\nBobo da Corte   Curinga para fundar ou estender. Só Bobos não têm poder. Ao anexar outro tipo, a guilda assume esse tipo.\nBruxa   Copie uma guilda da mesa. Sem guildas, revele e descarte o topo do monte e copie essa carta.\nCavaleiro   Peça um tipo de carta a alguém. Se tiver, essa pessoa deve entregar uma.\nEstrela   Todos compram uma carta em sentido horário.\nMago   Compre 3, guarde 1 e descarte as outras 2.\nMendigo   Tire 1 carta ao acaso da maior mão. Escolha em caso de empate. Se a maior for a sua, compre 1.\nMercador   Troque 2 por 2. Cada pessoa escolhe o que entrega.\nMonge   Compre 2 cartas.\nNobre   Os dois próximos dão 1 carta cada, à escolha deles. Em duelo, receba 1 do rival e compre 1 do monte.\nPatrulheiro   Pegue para sua mão um membro de qualquer guilda.\nSacerdote   Olhe a mão rival, pegue uma carta à sua escolha e entregue uma sua em troca."
+        },
+        {
+          "titulo": "05   EXCEÇÕES  /  SEM CARTAS OU SEM ALVO",
+          "pagina": 1,
+          "texto": "Se faltar carta para pagar um efeito, compre o que falta antes de resolvê-lo. Sem mão nem guilda, sua ação é comprar 2. Sem alvo, descarte o Assassino ou Patrulheiro e compre 1.\nSem mão e só com uma guilda de Bobos, Assassinos ou Patrulheiros, compre 1 como ação. A compra normal do fim do turno continua valendo."
+        }
+      ],
+      "fonte": "https://drive.google.com/file/d/1uy9gM92fn-mT55s6UG8QimV_ZuxEnnL6/view",
+      "data": "2026-12-27",
+      "paginas": 1,
+      "sha256": "eead23b287dd68a088a713d1f29ca1c47cb19f13489f1423dd332b14b78b0dc6"
+    },
+    {
+      "id": "dino-racer-guia-rapido-a4",
+      "jogos": [
+        "dino-racer"
+      ],
+      "titulo": "Dino Racer · Guia rápido A4",
+      "arquivo": "Dino_Racer_Guia_Rapido_A4.pdf",
+      "url": "guias/Dino_Racer_Guia_Rapido_A4.pdf",
+      "permissao": "Resumo original do Mesa Certa para a atualização autorizada pelo proprietário.",
+      "natureza": "Guia de consulta independente. Em caso de dúvida, prevalece o manual da edição.",
+      "tipo": "consulta-rapida",
+      "secoes": [
+        {
+          "titulo": "01   PREPARAÇÃO DA PISTA",
+          "pagina": 1,
+          "texto": "Ponha a largada à esquerda. Abaixo dela alinhe os cinco dinos na ordem da tabela ao lado, um por raia. À direita da largada, disponha 7 checkpoints aleatórios fechados e depois a bandeira de chegada.\nEmbaralhe as 100 cartas de corrida. Ponha Race End embaixo do monte e entregue-o a um narrador sorteado. Ninguém começa com apostas."
+        },
+        {
+          "titulo": "02   TURNO DO NARRADOR E ESCOLHA DAS CARTAS",
+          "pagina": 1,
+          "texto": "Revelar   Vire uma carta por vez. Anuncie o dino e avance-o 1 casa imediatamente. Revele uma carta a mais que o número de pessoas. Em 4, por exemplo, são 5 cartas.\nInterromper   Quando todos alcançarem ou passarem um checkpoint fechado, vire-o e aplique o efeito antes de continuar.\nEscolher   O narrador pega 1 das cartas reveladas. Em sentido horário, os demais pegam 1 cada. Mantenham as apostas abertas.\nSobra   Avance mais 1 casa com o dino da última carta e descarte-a. Verifique a pista. Passe o monte à esquerda após a escolha.\n   A bandeira encerra a prova na hora, mesmo por efeito de pista. Se a corrida acabar antes das escolhas, descarte as cartas dessa rodada. O narrador continua o mesmo."
+        },
+        {
+          "titulo": "03   ATENÇÃO AOS CHECKPOINTS",
+          "pagina": 1,
+          "texto": "Resolva primeiro o mais próximo da largada e confira as posições de novo. Um recuo pode impedir o próximo efeito. Nenhum dino recua além da largada.\nUpset troca o primeiro e o último, inclusive as raias. Wipeout traz o líder de volta ao checkpoint sem mudar de raia. Turbo vira uma carta extra, avança o dino 2 e descarta a carta. Neck and Neck leva o terceiro à altura do líder, na própria raia."
+        },
+        {
+          "titulo": "04   PONTOS POR CARTA DE APOSTA",
+          "pagina": 1,
+          "texto": "Classifique pela distância percorrida. Na mesma casa, o dino da raia mais alta fica à frente. Cada carta do quarto ou quinto colocado vale zero.\nT-Rex · 22 cartas  |  1º = 4  /  2º = 2  /  3º = 1.\nRaptor · 21 cartas  |  1º = 5  /  2º = 3  /  3º = 1.\nSteggy · 20 cartas  |  1º = 6  /  2º = 4  /  3º = 1.\nTri-Top · 19 cartas  |  1º = 7  /  2º = 5  /  3º = 1.\nBronto · 18 cartas  |  1º = 8  /  2º = 6  /  3º = 1.\n   Exemplo • Bronto em 1º, Raptor em 2º e Steggy em 3º. Com 2 Brontos, 1 Raptor e 1 Steggy, você soma 16 + 3 + 1 = 20 pontos."
+        },
+        {
+          "titulo": "05   NOVA CORRIDA E FIM DA PARTIDA",
+          "pagina": 1,
+          "texto": "Anote o total de cada um e descarte as apostas. Reponha os dinos nas raias originais. Guarde os checkpoints fechados na pista, retire os abertos e complete pelo lado da largada.\nExtensão   1ª prova com 7 checkpoints. Na 2ª, use 8. Na 3ª, use 9. Continue com o mesmo monte de corrida, sem reembaralhar.\nAssim que Race End aparecer, a partida termina. Pontue a prova pela posição atual. Caso contrário, termine após a 3ª prova. Vence a soma mais alta. Em empate, compare a melhor prova individual. Se persistir, vitória compartilhada."
+        },
+        {
+          "titulo": "06   PREPARAÇÃO DAS OPÇÕES OFICIAIS",
+          "pagina": 1,
+          "texto": "Em 2 ou 3   Revele 5 cartas em dupla ou 7 em trio. Façam duas voltas pegando 1 por vez. A sobra dá o passo extra.\nApostas ocultas   Guarde as cartas de aposta viradas para baixo. Só o dono pode consultá-las antes da pontuação."
+        }
+      ],
+      "fonte": "https://cdn.shopify.com/s/files/1/0008/7703/5638/files/DR_Rulebook.pdf?v=1777930885",
+      "data": "2026-12-27",
+      "paginas": 1,
+      "sha256": "17534c6c63aa5d42e86d10c3f1caf1fcb8d891fcbd331560a09e8e19c434cf66"
+    },
+    {
+      "id": "caveiras-de-sedlec-guia-rapido-a4",
+      "jogos": [
+        "caveiras-de-sedlec"
+      ],
+      "titulo": "Caveiras de Sedlec · Guia rápido A4",
+      "arquivo": "Caveiras_de_Sedlec_Guia_Rapido_A4.pdf",
+      "url": "guias/Caveiras_de_Sedlec_Guia_Rapido_A4.pdf",
+      "permissao": "Resumo original do Mesa Certa para a atualização autorizada pelo proprietário.",
+      "natureza": "Guia de consulta independente. Em caso de dúvida, prevalece o manual da edição.",
+      "tipo": "consulta-rapida",
+      "secoes": [
+        {
+          "titulo": "01   PREPARAÇÃO  /  2 A 4 JOGADORES",
+          "pagina": 1,
+          "texto": "Em 2 ou 3, embaralhe as 18 cartas básicas. Monte seis pilhas fechadas de 3 cartas, em duas fileiras de três. Vire o topo de uma pilha. Começa quem visitou um cemitério mais recentemente. Sigam em sentido horário.\n   Em 4 • Use pelo menos 24 cartas de caveiras. Para a primeira partida, misture as 18 da base às 6 de Carrascos e use seis pilhas de 4. Cada pessoa constrói um ossuário de 6 cartas. Veja o verso."
+        },
+        {
+          "titulo": "02   TURNO  /  ESCOLHA UMA AÇÃO",
+          "pagina": 1,
+          "texto": "Cavar   Abra 2 topos fechados de pilhas diferentes e pegue 1 dos que acabou de revelar. Deixe o outro aberto. Se só houver 1 topo fechado, abra e pegue esse. Sem topo fechado, não cave.\nColetar   Pegue 1 carta que já estava aberta no topo de uma pilha. O próximo topo continua fechado.\nEmpilhar   Jogue 1 carta da sua mão no ossuário. Se começar o turno com 2 cartas na mão, empilhar é obrigatório."
+        },
+        {
+          "titulo": "03   MONTAGEM  /  DA BASE PARA O ALTO",
+          "pagina": 1,
+          "texto": "2 pessoas   •   4 + 3 + 2 = 9 cartas   3 ou 4 pessoas   •   3 + 2 + 1 = 6 cartas\nComece na base e amplie pelas pontas. Acima dela, centralize cada carta sobre duas vizinhas de baixo. Pode subir antes de fechar a fileira. As cartas ficam em pé, sem girar nem inverter."
+        },
+        {
+          "titulo": "04   PONTUAÇÃO  /  SOME POR TIPO",
+          "pagina": 1,
+          "texto": "   Uma fileira de cartas tem dois níveis de caveiras. Adjacência exige uma borda em comum. Encostar só pelas pontas não conta.\nNobre   Ganhe 1 ponto por Nobre ou Camponês em qualquer nível inferior. Conte separadamente para cada Nobre, mesmo fora da coluna dele.\nCamponês   Vale 1 ponto em qualquer posição.\nClérigo   Cada nível com pelo menos 1 Clérigo rende 2 pontos no total. Dois no mesmo nível continuam valendo 2.\nRomântico   Forme pares adjacentes. Cada par rende 6 pontos. Ninguém entra em dois pares e o solitário vale zero.\nCriminoso   Vale 2 se encostar em pelo menos 1 Clérigo. Não ganha pontos extras por tocar dois ou mais."
+        },
+        {
+          "titulo": "05   EXEMPLO DE CONTAGEM",
+          "pagina": 1,
+          "texto": "Um Nobre com 3 Camponeses e 1 Nobre abaixo rende 4. Os 3 Camponeses também valem seus próprios 3 pontos. A pontuação do outro Nobre é calculada à parte.\nTrês Românticos em linha formam um único par de 6 pontos. Com Poetas, a escolha de qual ficará sozinho pode mudar o resultado."
+        },
+        {
+          "titulo": "06   FIM E DESEMPATE",
+          "pagina": 1,
+          "texto": "Pare de jogar quando preencher seu ossuário. Quando todos terminarem, some os pontos de cada tipo. Com expansões podem sobrar cartas.\nGanha o maior total. Em empate, compare o maior subtotal de cada pessoa, mesmo que seja de tipos diferentes. Persistindo, compare o segundo maior e assim por diante."
+        },
+        {
+          "titulo": "07   PREPARAÇÃO DAS MINIEXPANSÕES",
+          "pagina": 2,
+          "texto": "Parta das 18 cartas básicas. Os módulos com 6 cartas são Carrascos, Guardas do Castelo, Poetas, Seguidores, Mercadores e Campeões. Bobos da Corte e Grandes Campeões acrescentam 1 carta cada.\n   Conexão • Conte as caveiras do tipo pedido que encostam na peça e as ligadas a elas por uma cadeia contínua desse tipo. Cada caveira conta uma vez para a peça avaliada."
+        },
+        {
+          "titulo": "08   PONTUAÇÃO DOS OITO MÓDULOS",
+          "pagina": 2,
+          "texto": "Carrasco   1 ponto pelo próprio Carrasco e mais 1 por Criminoso conectado. Um grupo de três dá 4 pontos ao Carrasco.\nGuarda do Castelo   1 ponto e mais 1 por Nobre em qualquer nível inferior.\nPoeta   4 por Romântico adjacente que ficou sem par. Resolva os pares antes de avaliar os Poetas.\nSeguidor   Para cada Seguidor, escolha um lado. Ganhe 1 por Clérigo acima ou 1 por Clérigo abaixo. Ignore o nível dele.\nMercador   Some 2 por Camponês adjacente e subtraia 2 por Criminoso adjacente. O resultado pode ser negativo.\nBobo da Corte   1 por caveira. Ao jogar uma carta no lugar da carta de Bobos, mova esta para uma posição válida. No solo, pode mudar de estrutura.\nCampeão   1 por caveira conectada do tipo de apoiador indicado.\nGrande Campeão   1 por Campeão conectado, incluindo o outro Grande Campeão da própria carta."
+        },
+        {
+          "titulo": "09   SOLO  /  PREPARAÇÃO",
+          "pagina": 2,
+          "texto": "Ostensório   Seis esculturas sem exigência de outro módulo. É a opção mais simples para começar.\nCoroa de Ossos   Seis outras esculturas. Inclua a expansão indicada pelo efeito de pontuação. Você pode misturar as duas séries.\nSorteie uma carta para definir a forma da escultura e outra para o efeito extra de pontuação, usando o verso. Separe o restante das esculturas.\nEmbaralhe as cartas de caveira escolhidas com as 18 básicas. Faça 4 pilhas fechadas de tamanhos tão iguais quanto possível, em 2 × 2. Abra dois topos e use um deles para iniciar a escultura. Deixe o outro aberto."
+        },
+        {
+          "titulo": "10   TURNO SOLO E APOIOS",
+          "pagina": 2,
+          "texto": "Não há mão. Cave ou colete como na frente e coloque a carta imediatamente no ossuário de 4 + 3 + 2 ou na escultura sorteada.\nNa escultura, uma âncora roxa está sempre disponível. Nas demais posições, complete antes todos os apoios indicados logo abaixo. Pode haver apenas um. Se a posição não tiver apoio embaixo, encoste-a lateralmente em outra carta."
+        },
+        {
+          "titulo": "11   FIM E PONTUAÇÃO SOLO",
+          "pagina": 2,
+          "texto": "Complete 9 cartas em cada estrutura. Resolva os efeitos anteriores à pontuação. Calcule cada estrutura com as regras das caveiras e aplique a condição extra da partida. Some os resultados.\n60–64 pontos   Monge Humilde\n65–69 pontos   Construtor Macabro\n70–74 pontos   Criador Renomado\n75 ou mais   Artesão Lendário"
+        }
+      ],
+      "fonte": "https://buttonshygames.com/products/skulls-of-sedlec",
+      "data": "2026-12-27",
+      "paginas": 2,
+      "sha256": "625b7adc55ff0055eb7b5af026c216df5c441c8f9ee3a6d65e1bfb30967e028c"
     }
   ],
   "pendencias": [
     {
       "arquivo": "Jaipur_Guia_Rapido_A4_Jogo_Base.pdf",
-      "motivo": "Fora das 47 aquisições confirmadas; não incorporado ao catálogo nem à biblioteca pública."
+      "motivo": "Fora das aquisições confirmadas; não incorporado ao catálogo nem à biblioteca pública."
     },
     {
       "arquivo": "Ossos_e_Gloria_Guia_Rapido_A4_Base_Duelo_Solo.pdf",
-      "motivo": "Fora das 47 aquisições confirmadas; não incorporado ao catálogo nem à biblioteca pública."
+      "motivo": "Fora das aquisições confirmadas; não incorporado ao catálogo nem à biblioteca pública."
     },
     {
       "arquivo": "Ranking_das_campanhas_solo.pdf",
@@ -14725,6 +15321,497 @@
         "fonte": "https://www.direwolfdigital.com/game-room-app/"
       },
       "resumoContextual": "Solo oficial · Dire Wolf Game Room. Partida solo do jogo físico assistida pelo aplicativo; não confundir com a adaptação digital integral."
+    },
+    {
+      "id": "medievallons-base",
+      "jogoId": "medievallons",
+      "nome": "Disputa de guildas",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [
+        "confronto",
+        "sabotagem",
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 3
+        },
+        {
+          "pessoas": 4
+        },
+        {
+          "pessoas": 5
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "medievallons-guia-rapido-a4"
+      ],
+      "compatibilidade": "Quebra-Ciclo no vermelho. Reembaralhe uma vez, preservando a carta de cima do descarte.",
+      "complexidade": "Leve a moderada",
+      "duracao": "30–40 min",
+      "planejamento": {
+        "partidaMin": 30,
+        "partidaMax": 40,
+        "preparacao": 2,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Português • Conclave, 13 poderes de leitura curta.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "medievallons-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Roube cartas e proteja seus conjuntos. Uma quarta carta evita que um único ataque desfaça a guilda.",
+      "ajusteEditorial": {
+        "familia": -3,
+        "casuais": 0,
+        "estrategicos": 0,
+        "casais": 0,
+        "churrasco": 0
+      }
+    },
+    {
+      "id": "medievallons-duelo",
+      "jogoId": "medievallons",
+      "nome": "Duelo · melhor de três",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [
+        "confronto",
+        "sabotagem",
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "medievallons-guia-rapido-a4"
+      ],
+      "compatibilidade": "Quebra-Ciclo no amarelo. Cada partida acaba na terceira guilda ou no primeiro esgotamento.",
+      "complexidade": "Leve a moderada",
+      "duracao": "30–60 min",
+      "planejamento": {
+        "partidaMin": 30,
+        "partidaMax": 60,
+        "preparacao": 2,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Português • Conclave, 13 poderes de leitura curta.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "medievallons-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "série"
+      },
+      "resumoContextual": "No duelo, o Nobre recebe uma carta do rival e compra outra. São até três partidas com o mesmo adversário."
+    },
+    {
+      "id": "dino-racer-base",
+      "jogoId": "dino-racer",
+      "nome": "Corrida com apostas abertas",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        },
+        {
+          "pessoas": 3
+        },
+        {
+          "pessoas": 4
+        },
+        {
+          "pessoas": 5
+        },
+        {
+          "pessoas": 6
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "dino-racer-guia-rapido-a4"
+      ],
+      "compatibilidade": "As cartas escolhidas ficam visíveis. Revele uma a mais que o número de pessoas.",
+      "complexidade": "Leve",
+      "duracao": "10–20 min",
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 3,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Guia em português com os nomes dos efeitos do manual da Underdog Games.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "dino-racer-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Três provas com a mesma pilha de corrida. A última carta da oferta dá um passo extra ao dino."
+    },
+    {
+      "id": "dino-racer-dupla",
+      "jogoId": "dino-racer",
+      "nome": "Duas escolhas por pessoa",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        },
+        {
+          "pessoas": 3
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "dino-racer-guia-rapido-a4"
+      ],
+      "compatibilidade": "Variante oficial para grupos pequenos. Revele 5 em dupla ou 7 em trio.",
+      "complexidade": "Leve",
+      "duracao": "10–20 min",
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 3,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Guia em português com os nomes dos efeitos do manual da Underdog Games.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "dino-racer-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Dois giros em sentido horário, uma escolha por pessoa a cada volta. Ainda sobra uma carta para o passo extra.",
+      "ajusteEditorial": {
+        "familia": 1,
+        "casuais": 1,
+        "estrategicos": 4,
+        "casais": 3,
+        "churrasco": 0
+      }
+    },
+    {
+      "id": "dino-racer-ocultas",
+      "jogoId": "dino-racer",
+      "nome": "Apostas ocultas",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        },
+        {
+          "pessoas": 3
+        },
+        {
+          "pessoas": 4
+        },
+        {
+          "pessoas": 5
+        },
+        {
+          "pessoas": 6
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "dino-racer-guia-rapido-a4"
+      ],
+      "compatibilidade": "Variante oficial. Somente o dono consulta suas apostas antes da pontuação.",
+      "complexidade": "Leve",
+      "duracao": "10–20 min",
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 3,
+        "ensino": 4,
+        "complexidade": 1,
+        "estrategia": 2,
+        "caos": 5,
+        "idioma": "Guia em português com os nomes dos efeitos do manual da Underdog Games.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "dino-racer-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "As apostas são mantidas fechadas até a chegada. As regras de corrida e a soma do pódio permanecem iguais.",
+      "ajusteEditorial": {
+        "familia": -1,
+        "casuais": -1,
+        "estrategicos": 0,
+        "casais": -1,
+        "churrasco": -1
+      }
+    },
+    {
+      "id": "caveiras-de-sedlec-base",
+      "jogoId": "caveiras-de-sedlec",
+      "nome": "Ossuário · jogo-base",
+      "versao": "1",
+      "origem": "oficial",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        },
+        {
+          "pessoas": 3
+        }
+      ],
+      "requer": [],
+      "app": false,
+      "guias": [
+        "caveiras-de-sedlec-guia-rapido-a4"
+      ],
+      "compatibilidade": "Use somente as 18 cartas básicas. Em dupla cada pessoa joga 9 cartas, em trio joga 6.",
+      "complexidade": "Leve a moderada",
+      "duracao": "10–20 min",
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 2,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 4,
+        "caos": 1,
+        "idioma": "Português • Across the Board, edição com dez miniexpansões.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "caveiras-de-sedlec-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Controle o limite de duas cartas na mão e dispute os topos visíveis. Cada carta tem dois níveis de caveiras."
+    },
+    {
+      "id": "caveiras-de-sedlec-modulos",
+      "jogoId": "caveiras-de-sedlec",
+      "nome": "Ossuário com Carrascos e módulos opcionais",
+      "versao": "1",
+      "origem": "oficial-expansao",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "individual"
+      ],
+      "tags": [
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 2
+        },
+        {
+          "pessoas": 3
+        },
+        {
+          "pessoas": 4,
+          "ajusteEditorial": {
+            "familia": 0,
+            "casuais": 0,
+            "estrategicos": 0,
+            "casais": 0,
+            "churrasco": 0
+          }
+        }
+      ],
+      "requer": [
+        "sedlec-carrascos"
+      ],
+      "app": false,
+      "guias": [
+        "caveiras-de-sedlec-guia-rapido-a4"
+      ],
+      "compatibilidade": "Misture as seis cartas de Carrascos às 18 iniciais. Em quatro, construa 3 + 2 + 1. Outro módulo de seis cartas também funciona.",
+      "complexidade": "Leve a moderada",
+      "duracao": "15–25 min",
+      "planejamento": {
+        "partidaMin": 15,
+        "partidaMax": 25,
+        "preparacao": 3,
+        "ensino": 6,
+        "complexidade": 2,
+        "estrategia": 4,
+        "caos": 1,
+        "idioma": "Português • Across the Board, edição com dez miniexpansões.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "caveiras-de-sedlec-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Cada Carrasco pontua por si e pelos Criminosos conectados. O verso do guia detalha os oito módulos de caveiras.",
+      "ajusteEditorial": {
+        "familia": -2,
+        "casuais": -2,
+        "estrategicos": -1,
+        "casais": -2,
+        "churrasco": -2
+      }
+    },
+    {
+      "id": "caveiras-de-sedlec-ostensorio",
+      "jogoId": "caveiras-de-sedlec",
+      "nome": "Solo · Ostensório",
+      "versao": "1",
+      "origem": "oficial-expansao",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "solo"
+      ],
+      "tags": [
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 1
+        }
+      ],
+      "requer": [
+        "sedlec-ostensorio"
+      ],
+      "app": false,
+      "guias": [
+        "caveiras-de-sedlec-guia-rapido-a4"
+      ],
+      "compatibilidade": "Use o jogo-base e Ostensório. Sorteie uma forma e um efeito em duas cartas distintas.",
+      "complexidade": "Leve a moderada",
+      "duracao": "10–20 min",
+      "planejamento": {
+        "partidaMin": 10,
+        "partidaMax": 20,
+        "preparacao": 3,
+        "ensino": 5,
+        "complexidade": 2,
+        "estrategia": 4,
+        "caos": 1,
+        "idioma": "Português • Across the Board, edição com dez miniexpansões.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "caveiras-de-sedlec-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Sem mão, distribua cada escolha entre a escultura e o ossuário. A primeira faixa começa em 60 pontos.",
+      "grupo": "Solo",
+      "soloPerfil": "puzzle",
+      "editorialSolo": {
+        "desafio": 4,
+        "praticidade": 5,
+        "adversario": 0,
+        "variedade": 4,
+        "combos": 4,
+        "progressao": 0,
+        "confronto": 0,
+        "chefoes": 0
+      },
+      "justificativaSolo": "Quebra-cabeça de pontuação com duas estruturas e metas variáveis. Sem oponente, campanha, confronto ou chefão. Valores editoriais iniciais."
+    },
+    {
+      "id": "caveiras-de-sedlec-coroa",
+      "jogoId": "caveiras-de-sedlec",
+      "nome": "Solo · Coroa de Ossos",
+      "versao": "1",
+      "origem": "oficial-expansao",
+      "maturidade": "regras-documentadas",
+      "tipos": [
+        "solo"
+      ],
+      "tags": [
+        "combos"
+      ],
+      "configuracoes": [
+        {
+          "pessoas": 1
+        }
+      ],
+      "requer": [
+        "sedlec-coroa",
+        "sedlec-carrascos",
+        "sedlec-guardas",
+        "sedlec-poetas",
+        "sedlec-seguidores",
+        "sedlec-mercadores",
+        "sedlec-campeoes"
+      ],
+      "app": false,
+      "guias": [
+        "caveiras-de-sedlec-guia-rapido-a4"
+      ],
+      "compatibilidade": "Inclua o módulo indicado pelo efeito sorteado. Os módulos necessários integram a caixa brasileira.",
+      "complexidade": "Leve a moderada",
+      "duracao": "15–25 min",
+      "planejamento": {
+        "partidaMin": 15,
+        "partidaMax": 25,
+        "preparacao": 4,
+        "ensino": 6,
+        "complexidade": 2,
+        "estrategia": 4,
+        "caos": 1,
+        "idioma": "Português • Across the Board, edição com dez miniexpansões.",
+        "natureza": "Estimativa editorial R05 para organizar a mesa, sem cronometragem.",
+        "fonte": "caveiras-de-sedlec-guia-rapido-a4",
+        "ajustarPorPessoas": false,
+        "unidade": "partida"
+      },
+      "resumoContextual": "Combine os requisitos do bônus com a escultura. Cada uma das duas estruturas termina com 9 cartas.",
+      "grupo": "Solo",
+      "soloPerfil": "puzzle",
+      "editorialSolo": {
+        "desafio": 4,
+        "praticidade": 4,
+        "adversario": 0,
+        "variedade": 5,
+        "combos": 4,
+        "progressao": 0,
+        "confronto": 0,
+        "chefoes": 0
+      },
+      "justificativaSolo": "Quebra-cabeça de pontuação com duas estruturas e metas variáveis. Sem oponente, campanha, confronto ou chefão. Valores editoriais iniciais."
     }
   ],
   "recursos": [
@@ -15626,7 +16713,7 @@
       "homologado": "Homologado pelo usuário"
     }
   },
-  "revisao": "R04.1",
+  "revisao": "R05",
   "skullKingR04": {
     "edicao": "Devir — confirmada pelo proprietário",
     "fonte": "Manual Devir em português publicado pela Grandpa Beck’s Games, copyright 2024",
@@ -17778,5 +18865,16 @@
       ],
       "limites": "Commander requer auditar cartas de suporte elegíveis. Supervilão clássico requer bônus e compatibilidade no painel. Campanhas usam elenco e vilão do capítulo. Esses sorteios automáticos permanecem desabilitados; os modos continuam disponíveis no catálogo."
     }
+  },
+  "origemR05": {
+    "referencia": "9e0132860886b427910f2b6d59992186c6363e57",
+    "data": "2026-12-27",
+    "adicoes": [
+      "medievallons",
+      "dino-racer",
+      "caveiras-de-sedlec"
+    ],
+    "criterio": "Perfis e escala histórica R04.1. As três fichas usam adequação editorial até que haja avaliações pessoais. As duas modalidades solo de Sedlec têm pesos próprios do ranking solo.",
+    "guias": "Resumos originais do Mesa Certa em português. As regras oficiais prevalecem."
   }
 }
